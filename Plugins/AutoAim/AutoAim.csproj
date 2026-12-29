@@ -2,13 +2,15 @@
 
   <PropertyGroup>
     <TargetFramework>net10.0-windows</TargetFramework>
+	<PlatformTarget>x64</PlatformTarget>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <NoWarn>1701;1702;1591</NoWarn>
     <OutputType>Library</OutputType>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <EnableDynamicLoading>true</EnableDynamicLoading>
-    <PlatformTarget>x64</PlatformTarget>
+	<PluginRepository>https://github.com/charms2001/AutoMyAim-GameHelper2</PluginRepository>
+	<Version>3.1</Version>
   </PropertyGroup>
 
   <ItemGroup>

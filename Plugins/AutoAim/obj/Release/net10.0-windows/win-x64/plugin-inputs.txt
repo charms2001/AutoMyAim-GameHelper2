@@ -1,0 +1,9 @@
+﻿C:\Users\ziffr\Documents\GitHub\GameHelper\Plugins\AutoAim\Plugins\AutoAim\bin\Release\net10.0-windows\win-x64\AutoAim.dll
+https://github.com/charms2001/AutoMyAim-GameHelper2
+3.1
+Release
+Localization\en-US.json
+cimgui.dll
+libSkiaSharp.dll
+ClickableTransparentOverlay.dll
+GameOffsets.dll

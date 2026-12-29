@@ -1,0 +1,9 @@
+{
+  "name": "AutoAim",
+  "version": "3.1.0",
+  "repository": "https://github.com/charms2001/AutoMyAim-GameHelper2",
+  "gameHelper": {
+    "min": "3.1.0"
+  },
+  "description": "Moves the mouse cursor onto the best hostile monster near you while an aim key is held. You still press your own skills."
+}
