@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "CtW1z4cT1Ms=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ziffr\\.nuget\\packages\\imgui.net\\1.91.6.1\\imgui.net.1.91.6.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\GameHelper\\GameHelper.csproj'. Check that the project reference is valid and that the project file exists.",
+      "projectPath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+      "filePath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+      "libraryId": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\GameHelper\\GameHelper.csproj",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
+}
