@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoAim")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75bb8cfc567d0bbe19cac7ac67355bce53d3caa6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae75816542f8e3f9e1e35d9b568c0f7e257bceb0")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoAim")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoAim")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

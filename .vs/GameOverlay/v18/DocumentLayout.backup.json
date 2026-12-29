@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\",
+  "WorkspaceRootPath": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{543D6633-A38C-4AD3-8427-00C4FAB95156}|Plugins\\AutoAim\\AutoAim.csproj|c:\\users\\ziffr\\documents\\github\\automyaim-gamehelper2\\plugins\\autoaim\\autoaim.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{543D6633-A38C-4AD3-8427-00C4FAB95156}|Plugins\\AutoAim\\AutoAim.csproj|c:\\users\\ziffr\\documents\\github\\gamehelper\\plugins\\autoaim\\plugins\\autoaim\\autoaim.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{543D6633-A38C-4AD3-8427-00C4FAB95156}|Plugins\\AutoAim\\AutoAim.csproj|solutionrelative:plugins\\autoaim\\autoaim.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "AutoAim",
-              "DocumentMoniker": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+              "DocumentMoniker": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\AutoAim.csproj",
               "RelativeDocumentMoniker": "Plugins\\AutoAim\\AutoAim.csproj",
-              "ToolTip": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+              "ToolTip": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\AutoAim.csproj",
               "RelativeToolTip": "Plugins\\AutoAim\\AutoAim.csproj",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-29T08:29:36.409Z",
               "EditorCaption": "",

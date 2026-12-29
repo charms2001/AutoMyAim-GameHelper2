@@ -1,0 +1,91 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "AutoAim/1.0.0": {
+        "dependencies": {
+          "ImGui.NET": "1.91.6.1"
+        },
+        "runtime": {
+          "AutoAim.dll": {}
+        }
+      },
+      "ImGui.NET/1.91.6.1": {
+        "native": {
+          "runtimes/win-x64/native/cimgui.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "cimgui.dll"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/4.159.0": {
+        "native": {
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.dll"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.pdb"
+          }
+        }
+      },
+      "ClickableTransparentOverlay/11.1.0": {
+        "dependencies": {
+          "ImGui.NET": "1.91.6.1",
+          "SkiaSharp.NativeAssets.Win32": "4.159.0"
+        },
+        "runtime": {
+          "ClickableTransparentOverlay.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.1.0.0"
+          }
+        }
+      },
+      "GameOffsets/1.0.0": {
+        "runtime": {
+          "GameOffsets.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AutoAim/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ImGui.NET/1.91.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ph3j8pO6UM28PPJWP+5LEJSPVPkd8ivpVS8tRyY9b0IHn1HDIrMZ2o/FdiXaYW6YhNxMHmbevw6Jcfs+IDKi0Q==",
+      "path": "imgui.net/1.91.6.1",
+      "hashPath": "imgui.net.1.91.6.1.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/4.159.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CaXGpYyLv7z3NDnZXmT2p+NeDJXFhjmcunNH9Q0rYS98iRYF2cNNK44YoF63oVYarFSNJzIPE+IyobGHG3TzsA==",
+      "path": "skiasharp.nativeassets.win32/4.159.0",
+      "hashPath": "skiasharp.nativeassets.win32.4.159.0.nupkg.sha512"
+    },
+    "ClickableTransparentOverlay/11.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameOffsets/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

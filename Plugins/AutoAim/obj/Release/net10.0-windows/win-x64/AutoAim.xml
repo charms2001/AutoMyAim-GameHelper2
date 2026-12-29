@@ -1,0 +1,198 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AutoAim</name>
+    </assembly>
+    <members>
+        <member name="T:AutoAim.AimEngine">
+            <summary>
+                Chooses which monster the cursor should be moved onto. It scores every hostile,
+                living monster in range (closer is better, higher rarity is better) and then takes
+                the best one that is on screen, in line of sight and not excluded by a buff.
+            </summary>
+        </member>
+        <member name="T:AutoAim.AimEngine.Target">
+            <summary>
+                The monster that was chosen.
+            </summary>
+            <param name="Entity">the monster entity.</param>
+            <param name="Id">the entity id, used to keep the same target between searches.</param>
+        </member>
+        <member name="M:AutoAim.AimEngine.Target.#ctor(GameHelper.RemoteObjects.States.InGameStateObjects.Entity,System.UInt32)">
+            <summary>
+                The monster that was chosen.
+            </summary>
+            <param name="Entity">the monster entity.</param>
+            <param name="Id">the entity id, used to keep the same target between searches.</param>
+        </member>
+        <member name="P:AutoAim.AimEngine.Target.Entity">
+            <summary>the monster entity.</summary>
+        </member>
+        <member name="P:AutoAim.AimEngine.Target.Id">
+            <summary>the entity id, used to keep the same target between searches.</summary>
+        </member>
+        <member name="M:AutoAim.AimEngine.TryGetScreenPoint(GameHelper.RemoteObjects.States.InGameStateObjects.Entity,System.Int32,System.Numerics.Vector2@)">
+            <summary>
+                Converts the monster position to a point in the game window (same coordinate
+                space as the overlay, so it can be drawn directly).
+            </summary>
+            <param name="entity">the monster.</param>
+            <param name="verticalOffset">pixels added to Y (negative = up).</param>
+            <param name="point">resulting point.</param>
+            <returns>true when the position could be calculated.</returns>
+        </member>
+        <member name="M:AutoAim.AimEngine.IsOnScreen(System.Numerics.Vector2,System.Int32)">
+            <summary>
+                Checks that a point lies inside the game window, away from the edges.
+            </summary>
+            <param name="point">point in game window coordinates.</param>
+            <param name="margin">minimum distance from the window edge in pixels.</param>
+            <returns>true when the point is usable.</returns>
+        </member>
+        <member name="M:AutoAim.AimEngine.IsStillAlive(GameHelper.RemoteObjects.States.InGameStateObjects.Entity)">
+            <summary>
+                Checks that a previously chosen monster is still alive.
+            </summary>
+            <param name="entity">the monster.</param>
+            <returns>true when it can still be aimed at.</returns>
+        </member>
+        <member name="M:AutoAim.AimEngine.FindBest(AutoAim.AutoAimSettings,System.UInt32)">
+            <summary>
+                Searches the best target.
+            </summary>
+            <param name="settings">plugin settings.</param>
+            <param name="previousId">id of the target chosen last time (0 for none).</param>
+            <returns>the best target or null when nothing qualifies.</returns>
+        </member>
+        <member name="T:AutoAim.AutoAimCore">
+            <summary>
+                Moves the mouse cursor onto the best hostile monster near the player while the
+                aim key is held (or after the toggle key was pressed). The player still uses
+                skills by pressing their own keys, this plugin only aims.
+            </summary>
+        </member>
+        <member name="M:AutoAim.AutoAimCore.OnEnable(System.Boolean)">
+            <inheritdoc/>
+        </member>
+        <member name="M:AutoAim.AutoAimCore.OnDisable">
+            <inheritdoc/>
+        </member>
+        <member name="M:AutoAim.AutoAimCore.SaveSettings">
+            <inheritdoc/>
+        </member>
+        <member name="M:AutoAim.AutoAimCore.DrawSettings">
+            <inheritdoc/>
+        </member>
+        <member name="M:AutoAim.AutoAimCore.DrawUI">
+            <inheritdoc/>
+        </member>
+        <member name="T:AutoAim.AimActivation">
+            <summary>
+                How the aiming is switched on.
+            </summary>
+        </member>
+        <member name="F:AutoAim.AimActivation.HoldKey">
+            <summary>
+                Aim only while the hold key is pressed.
+            </summary>
+        </member>
+        <member name="F:AutoAim.AimActivation.ToggleKey">
+            <summary>
+                Press the toggle key once to start aiming and again to stop.
+            </summary>
+        </member>
+        <member name="T:AutoAim.AutoAimSettings">
+            <summary>
+                <see cref="T:AutoAim.AutoAimCore" /> plugin settings. Public fields are serialized
+                (see <see cref="T:AutoAim.AutoAimCore" /> for the serializer options).
+            </summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.Enabled">
+            <summary>Master switch of the plugin.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.Activation">
+            <summary>How aiming is activated.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.HoldKey">
+            <summary>Key that has to be held when <see cref="F:AutoAim.AutoAimSettings.Activation"/> is hold.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.ToggleKey">
+            <summary>Key that toggles aiming when <see cref="F:AutoAim.AutoAimSettings.Activation"/> is toggle.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.AimRange">
+            <summary>Maximum distance (grid units) of a monster that can be aimed at.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.RequireLineOfSight">
+            <summary>Only aim at monsters that are in line of sight.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.LineOfSightTolerance">
+            <summary>How many blocked terrain cells on the line are still tolerated.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.SkipInvulnerable">
+            <summary>Skip monsters that are currently invulnerable (cannot be damaged).</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.SkipBuffs">
+            <summary>Comma separated list of monster buff names. Monsters with one of them are skipped.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.MagicBonus">
+            <summary>Target score bonus for magic monsters.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.RareBonus">
+            <summary>Target score bonus for rare monsters.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.UniqueBonus">
+            <summary>Target score bonus for unique monsters.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.LowLifeBonus">
+            <summary>Target score bonus for monsters with little life left (0 = off).</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.StickyBonus">
+            <summary>Score bonus for keeping the current target, so the cursor does not flicker between monsters.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.UpdateIntervalMs">
+            <summary>Milliseconds between two target searches.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.VerticalOffsetPx">
+            <summary>Vertical offset (pixels) added to the aim point. Negative moves the aim point up.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.ScreenMarginPx">
+            <summary>Monsters closer than this many pixels to the window edge are ignored.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.SmoothingPercent">
+            <summary>Cursor smoothing, 0 = jump straight onto the target, 90 = very slow.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.RunInHideout">
+            <summary>Allow the plugin to work in hideouts (it never works in towns).</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.DryRun">
+            <summary>Only calculate and draw the target, never move the cursor. Good for testing.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.ShowTargetMarker">
+            <summary>Draw a ring around the chosen target.</summary>
+        </member>
+        <member name="F:AutoAim.AutoAimSettings.ShowStatus">
+            <summary>Show a small status line (active / paused and why).</summary>
+        </member>
+        <member name="T:AutoAim.Native">
+            <summary>
+                Minimal user32 wrappers used to read and move the mouse cursor.
+            </summary>
+        </member>
+        <member name="M:AutoAim.Native.TryGetCursor(System.Int32@,System.Int32@)">
+            <summary>
+                Gets the current cursor position in screen pixels.
+            </summary>
+            <param name="x">horizontal position.</param>
+            <param name="y">vertical position.</param>
+            <returns>true when the position could be read.</returns>
+        </member>
+        <member name="M:AutoAim.Native.MoveCursor(System.Int32,System.Int32)">
+            <summary>
+                Moves the cursor to the given position in screen pixels (virtual desktop coordinates).
+            </summary>
+            <param name="x">horizontal position.</param>
+            <param name="y">vertical position.</param>
+            <returns>true when the input was accepted by the system.</returns>
+        </member>
+    </members>
+</doc>
