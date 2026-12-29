@@ -1,19 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj": {}
+    "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\AutoAim.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj": {
+    "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\AutoAim.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+        "projectUniqueName": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\AutoAim.csproj",
         "projectName": "AutoAim",
-        "projectPath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\AutoAim.csproj",
+        "projectPath": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\AutoAim.csproj",
         "packagesPath": "C:\\Users\\ziffr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\AutoAim\\obj\\",
+        "outputPath": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\Plugins\\AutoAim\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
+          "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\NuGet.Config",
           "C:\\Users\\ziffr\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -22,15 +23,16 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://api.nuget.org/v3/index.json": {}
+          "https://api.nuget.org/v3/index.json": {},
+          "https://www.myget.org/F/mellinoe/api/v3/index.json": {}
         },
         "frameworks": {
           "net10.0-windows": {
             "framework": "net10.0-windows7.0",
             "targetAlias": "net10.0-windows",
             "projectReferences": {
-              "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\GameHelper\\GameHelper.csproj": {
-                "projectPath": "C:\\Users\\ziffr\\Documents\\GitHub\\AutoMyAim-GameHelper2\\Plugins\\GameHelper\\GameHelper.csproj",
+              "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\GameHelper\\GameHelper.csproj": {
+                "projectPath": "C:\\Users\\ziffr\\Documents\\GitHub\\GameHelper\\Plugins\\AutoAim\\GameHelper\\GameHelper.csproj",
                 "excludeAssets": "runtime"
               }
             }
@@ -350,6 +352,11 @@
             "System.Xml.XPath": "(,4.3.32767]",
             "System.Xml.XPath.XDocument": "(,5.0.32767]"
           }
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
         }
       }
     }
